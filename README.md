@@ -64,7 +64,7 @@ O foco do projeto é demonstrar:
 
 Interface inicial solicitando a **API Key da Groq**, com seleção de modelo e parâmetros ajustáveis.
 
-![Tela inicial do chatbot](assets/screenshots/chat-empty.png)
+![Tela inicial do chatbot](assets/screenshots/chat-empty.jpg)
 
 ---
 
@@ -72,7 +72,7 @@ Interface inicial solicitando a **API Key da Groq**, com seleção de modelo e p
 
 Conversa ativa utilizando o modelo **Llama 3.3 70B**, com resposta detalhada e streaming habilitado.
 
-![Chat em execução](assets/screenshots/chat-active.png)
+![Chat em execução](assets/screenshots/chat-active.jpg)
 
 ---
 
